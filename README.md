@@ -1,5 +1,20 @@
 # wisatabandung
 
+Wisata Bandung adalah proyek aplikasi mobile berbasis Flutter yang dikembangkan untuk membantu pengguna mengenal berbagai destinasi wisata di Bandung. Proyek ini masih dalam tahap pengembangan, dan fitur serta informasi wisata akan ditambahkan secara bertahap.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 A new Flutter project.
 
 ## Getting Started
